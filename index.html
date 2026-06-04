@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>NALICO NAFICO Reinsurer Edition</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --blue-950: #071846;
+      --blue-900: #09256b;
+      --blue-700: #11469f;
+      --red: #ee372c;
+      --gold: #d6ad5b;
+      --ink: #0d1633;
+      --muted: #65718a;
+      --line: rgba(13, 22, 51, 0.12);
+      --white: #ffffff;
+      --surface: #f5f7fb;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 84% 12%, rgba(17, 70, 159, 0.18), transparent 32rem),
+        linear-gradient(135deg, #eef3fb 0%, #ffffff 46%, #f7f1e6 100%);
+    }
+
+    main {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+      gap: clamp(28px, 5vw, 72px);
+      align-items: center;
+      width: min(1180px, calc(100vw - 40px));
+      margin: 0 auto;
+      padding: 36px 0;
+    }
+
+    .brand-kicker {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      color: var(--blue-900);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .brand-kicker::before {
+      content: "";
+      width: 42px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--blue-950);
+      font-size: clamp(42px, 6vw, 78px);
+      line-height: 0.94;
+      letter-spacing: 0;
+    }
+
+    .summary {
+      margin: 24px 0 0;
+      max-width: 620px;
+      color: #2d3857;
+      font-size: clamp(18px, 2vw, 24px);
+      line-height: 1.38;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--blue-950);
+      background: var(--white);
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 14px 32px rgba(7, 24, 70, 0.10);
+    }
+
+    .button.primary {
+      border-color: var(--red);
+      color: var(--white);
+      background: linear-gradient(135deg, var(--red), #c9251e);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .meta span {
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.64);
+    }
+
+    .preview {
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--blue-950), var(--blue-700));
+      box-shadow: 0 24px 70px rgba(7, 24, 70, 0.24);
+      overflow: hidden;
+    }
+
+    .preview::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-top: 5px solid var(--red);
+      pointer-events: none;
+    }
+
+    .preview img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 860px) {
+      main {
+        grid-template-columns: 1fr;
+        align-items: start;
+        width: min(100% - 28px, 620px);
+        padding: 26px 0 32px;
+      }
+
+      .preview {
+        order: -1;
+      }
+
+      .actions {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section aria-labelledby="deck-title">
+      <div class="brand-kicker">Beharry Financial Services Ecosystem</div>
+      <h1 id="deck-title">NALICO NAFICO</h1>
+      <p class="summary">Reinsurer Edition presentation copy for the St. Thomas Conference.</p>
+      <div class="actions" aria-label="Presentation actions">
+        <a class="button primary" href="NALICO-NAFICO-Reinsurer-Edition-St-Thomas-Conference.pdf" target="_blank" rel="noopener">Open PDF</a>
+        <a class="button" href="NALICO-NAFICO-Reinsurer-Edition-St-Thomas-Conference.pdf" download>Download PDF</a>
+      </div>
+      <div class="meta" aria-label="Deck details">
+        <span>Corporate profile</span>
+        <span>16 pages</span>
+        <span>PDF format</span>
+      </div>
+      <p class="note">If the PDF opens in a preview tab, use the browser download option to save a copy.</p>
+    </section>
+
+    <aside class="preview" aria-label="Presentation cover preview">
+      <img src="assets/cover-preview.png" alt="NALICO NAFICO presentation cover preview">
+    </aside>
+  </main>
+</body>
+</html>
